@@ -1,5 +1,11 @@
 # Trademarks
 
+Simple Mail is a changed version of [MailCraft](https://github.com/UCSLabs/mailcraft). It is not made or endorsed by UCS Labs or UCS Care Group Limited. The UCS Labs logo files and the code that showed them have been removed from this repository.
+
+The rest of this page is MailCraft's own notice, kept as it came.
+
+---
+
 "MailCraft", the UCS Labs name and the UCS Labs logos are trademarks of UCS Care Group Limited, trading as UCS Labs.
 
 The files in [`assets/trademarks/`](assets/trademarks/) are © UCS Care Group Limited, all rights reserved. They are **not** covered by the MIT or Apache-2.0 licence that covers MailCraft's own code and files (bundled fonts keep their own open licences, see [NOTICE](NOTICE)).

@@ -3326,6 +3326,11 @@ msgid "Bar on the Left"
 msgstr "Sáv a bal oldalon"
 
 #. interface
+#: crates/ui-egui/src/dialogs.rs
+msgid "Based on MailCraft, by UCS Labs and its contributors."
+msgstr ""
+
+#. interface
 #: crates/ui-egui/src/ews_setup.rs
 #, fuzzy
 msgid "Basic (user name and password over a secure connection)"
@@ -11201,12 +11206,6 @@ msgstr "Alacsony fontosságú"
 #, fuzzy
 msgid "Low on top"
 msgstr "A legkevésbé fontos elöl"
-
-#. interface
-#: crates/ui-egui/src/dialogs.rs
-#, fuzzy
-msgid "Made by UCS Labs"
-msgstr "Készítette: UCS Labs"
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
@@ -21987,12 +21986,6 @@ msgstr "A GNOME-fiók nem érhető el."
 #, fuzzy
 msgid "The Microsoft 365 group's calendar \"{name}\" can only be read for now, for one of these reasons: your organisation's administrator hasn't allowed MailCraft to change groups (Group.ReadWrite.All) or your organisation asks for a further step of signing in first, this account isn't a member of the group, or whether it is couldn't be checked just now. It is checked again with the next look at the calendars."
 msgstr "A(z) „{name}” Microsoft 365-csoportnaptár egyelőre csak olvasható, az alábbi okok egyike miatt: a szervezet rendszergazdája nem engedélyezte a MailCraftnak a csoportok módosítását (Group.ReadWrite.All), vagy a szervezet előbb egy további bejelentkezési lépést kér, a fiók nem tagja a csoportnak, vagy most nem sikerült ellenőrizni, hogy tagja-e. A naptárak következő lekérésekor ez újra ellenőrzésre kerül."
-
-#. interface
-#: crates/ui-egui/src/dialogs.rs
-#, fuzzy
-msgid "The UCS Labs name and logo are trademarks of UCS Care Group Limited; see TRADEMARKS.md."
-msgstr "Az UCS Labs név és logó a UCS Care Group Limited védjegye; lásd: TRADEMARKS.md."
 
 #. what a command says
 #: crates/mobile/src/mail_accounts.rs crates/mobile/src/sync_api.rs
@@ -36360,6 +36353,14 @@ msgstr "−Bin"
 #, fuzzy
 msgid "−Lines"
 msgstr "−Sorok"
+
+#, fuzzy
+#~ msgid "Made by UCS Labs"
+#~ msgstr "Készítette: UCS Labs"
+
+#, fuzzy
+#~ msgid "The UCS Labs name and logo are trademarks of UCS Care Group Limited; see TRADEMARKS.md."
+#~ msgstr "Az UCS Labs név és logó a UCS Care Group Limited védjegye; lásd: TRADEMARKS.md."
 
 #, fuzzy
 #~ msgid "A change still waiting to be sent to the previous calendar server is lost: {titles}."

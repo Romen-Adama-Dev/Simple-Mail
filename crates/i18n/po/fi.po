@@ -3330,6 +3330,11 @@ msgid "Bar on the Left"
 msgstr "Palkki vasemmalla"
 
 #. interface
+#: crates/ui-egui/src/dialogs.rs
+msgid "Based on MailCraft, by UCS Labs and its contributors."
+msgstr ""
+
+#. interface
 #: crates/ui-egui/src/ews_setup.rs
 #, fuzzy
 msgid "Basic (user name and password over a secure connection)"
@@ -11222,12 +11227,6 @@ msgstr "Vähemmän tärkeä"
 #, fuzzy
 msgid "Low on top"
 msgstr "Vähemmän tärkeät ensin"
-
-#. interface
-#: crates/ui-egui/src/dialogs.rs
-#, fuzzy
-msgid "Made by UCS Labs"
-msgstr "Tekijä: UCS Labs"
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
@@ -22018,12 +22017,6 @@ msgstr "GNOME-tili ei ole käytettävissä."
 #, fuzzy
 msgid "The Microsoft 365 group's calendar \"{name}\" can only be read for now, for one of these reasons: your organisation's administrator hasn't allowed MailCraft to change groups (Group.ReadWrite.All) or your organisation asks for a further step of signing in first, this account isn't a member of the group, or whether it is couldn't be checked just now. It is checked again with the next look at the calendars."
 msgstr "Microsoft 365 -ryhmän kalenteria \"{name}\" voi toistaiseksi vain lukea jostakin seuraavista syistä: organisaatiosi järjestelmänvalvoja ei ole sallinut MailCraftin muuttaa ryhmiä (Group.ReadWrite.All) tai organisaatiosi vaatii ensin lisävaiheen kirjautumisessa, tämä tili ei ole ryhmän jäsen, tai jäsenyyttä ei voitu juuri nyt tarkistaa. Se tarkistetaan uudelleen, kun kalentereita seuraavan kerran katsotaan."
-
-#. interface
-#: crates/ui-egui/src/dialogs.rs
-#, fuzzy
-msgid "The UCS Labs name and logo are trademarks of UCS Care Group Limited; see TRADEMARKS.md."
-msgstr "UCS Labs -nimi ja -logo ovat UCS Care Group Limitedin tavaramerkkejä; katso TRADEMARKS.md."
 
 #. what a command says
 #: crates/mobile/src/mail_accounts.rs crates/mobile/src/sync_api.rs
@@ -36398,4 +36391,12 @@ msgstr "−Bin"
 #, fuzzy
 msgid "−Lines"
 msgstr "−Rivit"
+
+#, fuzzy
+#~ msgid "Made by UCS Labs"
+#~ msgstr "Tekijä: UCS Labs"
+
+#, fuzzy
+#~ msgid "The UCS Labs name and logo are trademarks of UCS Care Group Limited; see TRADEMARKS.md."
+#~ msgstr "UCS Labs -nimi ja -logo ovat UCS Care Group Limitedin tavaramerkkejä; katso TRADEMARKS.md."
 

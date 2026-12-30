@@ -3332,6 +3332,11 @@ msgid "Bar on the Left"
 msgstr "Bară în stânga"
 
 #. interface
+#: crates/ui-egui/src/dialogs.rs
+msgid "Based on MailCraft, by UCS Labs and its contributors."
+msgstr ""
+
+#. interface
 #: crates/ui-egui/src/ews_setup.rs
 #, fuzzy
 msgid "Basic (user name and password over a secure connection)"
@@ -11239,12 +11244,6 @@ msgstr "Importanță scăzută"
 #, fuzzy
 msgid "Low on top"
 msgstr "Scăzută deasupra"
-
-#. interface
-#: crates/ui-egui/src/dialogs.rs
-#, fuzzy
-msgid "Made by UCS Labs"
-msgstr "Creat de UCS Labs"
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
@@ -22050,12 +22049,6 @@ msgstr "Contul GNOME este indisponibil."
 #, fuzzy
 msgid "The Microsoft 365 group's calendar \"{name}\" can only be read for now, for one of these reasons: your organisation's administrator hasn't allowed MailCraft to change groups (Group.ReadWrite.All) or your organisation asks for a further step of signing in first, this account isn't a member of the group, or whether it is couldn't be checked just now. It is checked again with the next look at the calendars."
 msgstr "Calendarul „{name}” al grupului Microsoft 365 poate fi deocamdată doar citit, din unul dintre aceste motive: administratorul organizației dvs. nu a permis MailCraft să modifice grupuri (Group.ReadWrite.All) sau organizația dvs. cere mai întâi un pas suplimentar de autentificare, acest cont nu este membru al grupului sau nu s-a putut verifica acum dacă este. Se verifică din nou la următoarea citire a calendarelor."
-
-#. interface
-#: crates/ui-egui/src/dialogs.rs
-#, fuzzy
-msgid "The UCS Labs name and logo are trademarks of UCS Care Group Limited; see TRADEMARKS.md."
-msgstr "Numele și sigla UCS Labs sunt mărci comerciale ale UCS Care Group Limited; vezi TRADEMARKS.md."
 
 #. what a command says
 #: crates/mobile/src/mail_accounts.rs crates/mobile/src/sync_api.rs
@@ -36631,6 +36624,14 @@ msgstr "−Bin"
 #, fuzzy
 msgid "−Lines"
 msgstr "−Linii"
+
+#, fuzzy
+#~ msgid "Made by UCS Labs"
+#~ msgstr "Creat de UCS Labs"
+
+#, fuzzy
+#~ msgid "The UCS Labs name and logo are trademarks of UCS Care Group Limited; see TRADEMARKS.md."
+#~ msgstr "Numele și sigla UCS Labs sunt mărci comerciale ale UCS Care Group Limited; vezi TRADEMARKS.md."
 
 #, fuzzy
 #~ msgid "A change still waiting to be sent to the previous calendar server is lost: {titles}."

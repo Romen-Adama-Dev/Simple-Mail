@@ -3327,6 +3327,11 @@ msgid "Bar on the Left"
 msgstr "ზოლად მარცხნივ"
 
 #. interface
+#: crates/ui-egui/src/dialogs.rs
+msgid "Based on MailCraft, by UCS Labs and its contributors."
+msgstr ""
+
+#. interface
 #: crates/ui-egui/src/ews_setup.rs
 #, fuzzy
 msgid "Basic (user name and password over a secure connection)"
@@ -11220,12 +11225,6 @@ msgstr "დაბალი პრიორიტეტი"
 #, fuzzy
 msgid "Low on top"
 msgstr "ჯერ დაბალი"
-
-#. interface
-#: crates/ui-egui/src/dialogs.rs
-#, fuzzy
-msgid "Made by UCS Labs"
-msgstr "შექმნილია UCS Labs-ის მიერ"
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
@@ -22020,12 +22019,6 @@ msgstr "GNOME ანგარიში მიუწვდომელია."
 #, fuzzy
 msgid "The Microsoft 365 group's calendar \"{name}\" can only be read for now, for one of these reasons: your organisation's administrator hasn't allowed MailCraft to change groups (Group.ReadWrite.All) or your organisation asks for a further step of signing in first, this account isn't a member of the group, or whether it is couldn't be checked just now. It is checked again with the next look at the calendars."
 msgstr "Microsoft 365 ჯგუფის კალენდრის „{name}“ ჯერჯერობით მხოლოდ წაკითხვაა შესაძლებელი, ერთ-ერთი ამ მიზეზის გამო: თქვენი ორგანიზაციის ადმინისტრატორს MailCraft-ისთვის ჯგუფების შეცვლის ნება არ მიუცია (Group.ReadWrite.All) ან თქვენი ორგანიზაცია ჯერ შესვლის დამატებით ნაბიჯს მოითხოვს, ეს ანგარიში ჯგუფის წევრი არ არის, ან ახლა ვერ შემოწმდა, არის თუ არა. ეს კვლავ შემოწმდება კალენდრების შემდეგი წაკითხვისას."
-
-#. interface
-#: crates/ui-egui/src/dialogs.rs
-#, fuzzy
-msgid "The UCS Labs name and logo are trademarks of UCS Care Group Limited; see TRADEMARKS.md."
-msgstr "UCS Labs-ის სახელი და ლოგო UCS Care Group Limited-ის სავაჭრო ნიშნებია; იხილეთ TRADEMARKS.md."
 
 #. what a command says
 #: crates/mobile/src/mail_accounts.rs crates/mobile/src/sync_api.rs
@@ -36400,6 +36393,14 @@ msgstr "−Bin"
 #, fuzzy
 msgid "−Lines"
 msgstr "−სტრ."
+
+#, fuzzy
+#~ msgid "Made by UCS Labs"
+#~ msgstr "შექმნილია UCS Labs-ის მიერ"
+
+#, fuzzy
+#~ msgid "The UCS Labs name and logo are trademarks of UCS Care Group Limited; see TRADEMARKS.md."
+#~ msgstr "UCS Labs-ის სახელი და ლოგო UCS Care Group Limited-ის სავაჭრო ნიშნებია; იხილეთ TRADEMARKS.md."
 
 #, fuzzy
 #~ msgid "A change still waiting to be sent to the previous calendar server is lost: {titles}."
