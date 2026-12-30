@@ -1,6 +1,6 @@
 # Trademarks
 
-Simple Mail is a changed version of [MailCraft](https://github.com/UCSLabs/mailcraft). It is not made or endorsed by UCS Labs or UCS Care Group Limited. The UCS Labs logo files and the code that showed them have been removed from this repository.
+Simple-Mail is a changed version of [MailCraft](https://github.com/UCSLabs/mailcraft). It is not made or endorsed by UCS Labs or UCS Care Group Limited. The UCS Labs logo files and the code that showed them have been removed from this repository.
 
 The rest of this page is MailCraft's own notice, kept as it came.
 

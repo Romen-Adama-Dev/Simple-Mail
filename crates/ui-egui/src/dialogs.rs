@@ -3618,7 +3618,7 @@ pub fn show(app: &mut MailApp, ctx: &egui::Context) {
                     });
                     return;
                 }
-                ui.label(egui::RichText::new("Simple Mail").font(semibold(20.0)).color(t.accent_text));
+                ui.label(egui::RichText::new("Simple-Mail").font(semibold(20.0)).color(t.accent_text));
                 ui.label(
                     egui::RichText::new(crate::i18n::fmt(tl!("Version {version}"), &[("version", env!("CARGO_PKG_VERSION"))])).color(t.text_dim),
                 );

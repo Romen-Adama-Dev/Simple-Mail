@@ -1,6 +1,6 @@
-# Colaborar en Simple Mail
+# Colaborar en Simple-Mail
 
-Abre una incidencia en este repositorio y cuenta qué falla o qué falta. Si es un fallo de MailCraft y no de lo que cambia Simple Mail, es mejor proponerlo en [su repositorio](https://github.com/UCSLabs/mailcraft), donde lo aprovecha más gente.
+Abre una incidencia en este repositorio y cuenta qué falla o qué falta. Si es un fallo de MailCraft y no de lo que cambia Simple-Mail, es mejor proponerlo en [su repositorio](https://github.com/UCSLabs/mailcraft), donde lo aprovecha más gente.
 
 Los cambios van en una rama y una pull request por tarea. No hay que firmar ningún acuerdo de cesión: tu código se publica con la misma licencia que el resto, MIT o Apache-2.0. No pongas correos, nombres ni datos reales en las incidencias.
 

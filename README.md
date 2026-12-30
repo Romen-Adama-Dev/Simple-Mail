@@ -1,4 +1,4 @@
-# Simple Mail
+# Simple-Mail
 
 [![Licencia: MIT o Apache-2.0](https://img.shields.io/badge/licencia-MIT%20o%20Apache--2.0-blue)](#licencia)
 [![Rust 1.95+](https://img.shields.io/badge/rust-1.95%2B-orange?logo=rust)](https://www.rust-lang.org)
@@ -6,7 +6,7 @@
 
 Gestor de correo, calendario y contactos para la familia de aplicaciones Simple. Usa como base [MailCraft](https://github.com/UCSLabs/mailcraft), un cliente libre escrito en Rust con un manejo parecido al de Outlook.
 
-**English:** Simple Mail is the mail, calendar and contacts client of the Simple app family. It is a fork of [MailCraft](https://github.com/UCSLabs/mailcraft), which we use as its base. There are no releases yet. See [the original README](README-MAILCRAFT.md) for features and build steps.
+**English:** Simple-Mail is the mail, calendar and contacts client of the Simple app family. It is a fork of [MailCraft](https://github.com/UCSLabs/mailcraft), which we use as its base. There are no releases yet. See [the original README](README-MAILCRAFT.md) for features and build steps.
 
 ## Estado
 
@@ -45,4 +45,4 @@ cargo run --release -p mailcraft -- --sample
 
 MIT o Apache-2.0, a elegir, igual que MailCraft: [LICENSE-MIT](LICENSE-MIT), [LICENSE-APACHE](LICENSE-APACHE). La autoría original se conserva en [NOTICE](NOTICE) y [ATTRIBUTION.md](ATTRIBUTION.md).
 
-«MailCraft» y «UCS Labs» son marcas de UCS Care Group Limited. Simple Mail es un proyecto independiente, sin relación con ellos ni con Microsoft. Más detalle en [TRADEMARKS.md](TRADEMARKS.md).
+«MailCraft» y «UCS Labs» son marcas de UCS Care Group Limited. Simple-Mail es un proyecto independiente, sin relación con ellos ni con Microsoft. Más detalle en [TRADEMARKS.md](TRADEMARKS.md).
