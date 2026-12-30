@@ -1,3 +1,15 @@
+# Colaborar en Simple-Mail
+
+Abre una incidencia en este repositorio y cuenta qué falla o qué falta. Si es un fallo de MailCraft y no de lo que cambia Simple-Mail, es mejor proponerlo en [su repositorio](https://github.com/UCSLabs/mailcraft), donde lo aprovecha más gente.
+
+Los cambios van en una rama y una pull request por tarea. No hay que firmar ningún acuerdo de cesión: tu código se publica con la misma licencia que el resto, MIT o Apache-2.0. No pongas correos, nombres ni datos reales en las incidencias.
+
+**English:** open an issue here, one branch and one pull request per change. No contributor agreement to sign; your code is released under MIT or Apache-2.0, like the rest. Bugs that come from MailCraft are best reported upstream.
+
+La guía técnica de MailCraft sigue abajo tal como llegó. Lo que dice sobre su acuerdo de colaboración, sus formularios y sus plazos se aplica solo a su repositorio.
+
+---
+
 # Contributing to MailCraft
 
 > **Status:** current · **Written:** 2026-10-15 · **Last updated:** 2026-12-08 · **Change:** patch
